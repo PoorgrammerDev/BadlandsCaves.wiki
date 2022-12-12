@@ -4,7 +4,7 @@ This wiki is mainly intended to explain gameplay mechanics to players, and is bu
 ## Guide Book Sections
 [Introduction](Introduction)
 
-[Thirst and Toxicity](Thirst and Toxicity)
+[Thirst and Toxicity](Thirst-Toxicity)
 
 [Deaths](Deaths)
 
@@ -16,14 +16,14 @@ This wiki is mainly intended to explain gameplay mechanics to players, and is bu
 
 [Chaos](Chaos)
 
-[Hallowed Chambers](Hallowed Chambers)
+[Hallowed Chambers](Hallowed-Chambers)
 
 [Hardmode](Hardmode)
 
-[Ascended Monsters](Ascended Monsters)
+[Ascended Monsters](Ascended-Monsters)
 
-[Alternate Dimensions](Alternate Dimensions)
+[Alternate Dimensions](Alternate-Dimensions)
 
-[Starlight Set](Starlight Set)
+[Starlight Set](Starlight-Set)
 
-[Voidmatter Set](Voidmatter Set)
+[Voidmatter Set](Voidmatter-Set)
