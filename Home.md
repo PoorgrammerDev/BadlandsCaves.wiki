@@ -19,8 +19,25 @@ This wiki is mainly intended to explain gameplay mechanics to players, and is bu
 [Classes]()
 
 [Puresoul]()
+
 [Sorcerer]()
+
 [Dungeons]()
+
 [Chaos]()
+
 [Hallowed Chambers]()
 
+[Hardmode]()
+
+[Ascended Monsters]()
+
+[Alternate Dimensions]()
+
+[Starlight Set]()
+
+[Nebulites]()
+
+[Voidmatter Set]()
+
+[Artifacts]()
