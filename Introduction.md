@@ -8,4 +8,4 @@ Survive. Build your civilization. Explore the caverns for gear and power. Walk d
 
 ## Getting Started
 
-Basic tools and weapons can be acquired by finding dirt for the sapling. Fishing can be a good early-game food source, and you will need to bottle water to quench your [Thirst]().
+Basic tools and weapons can be acquired by finding dirt for the sapling. Fishing can be a good early-game food source, and you will need to bottle water to quench your [Thirst](Thirst-Toxicity).
