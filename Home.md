@@ -4,38 +4,26 @@ This wiki is mainly intended to explain gameplay mechanics to players, and is bu
 ## Guide Book Sections
 [Introduction](Introduction)
 
-[Thirst]()
+[Thirst and Toxicity](Thirst and Toxicity)
 
-[Toxicity]()
+[Deaths](Deaths)
 
-[Deaths]()
+[Fishing](Fishing)
 
-[Purifying Water]()
+[Classes](Classes)
 
-[Fishing]()
+[Dungeons](Dungeons)
 
-[Classes]()
+[Chaos](Chaos)
 
-[Puresoul]()
+[Hallowed Chambers](Hallowed Chambers)
 
-[Sorcerer]()
+[Hardmode](Hardmode)
 
-[Dungeons]()
+[Ascended Monsters](Ascended Monsters)
 
-[Chaos]()
+[Alternate Dimensions](Alternate Dimensions)
 
-[Hallowed Chambers]()
+[Starlight Set](Starlight Set)
 
-[Hardmode]()
-
-[Ascended Monsters]()
-
-[Alternate Dimensions]()
-
-[Starlight Set]()
-
-[Nebulites]()
-
-[Voidmatter Set]()
-
-[Artifacts]()
+[Voidmatter Set](Voidmatter Set)
